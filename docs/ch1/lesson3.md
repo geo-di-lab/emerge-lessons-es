@@ -1,5 +1,7 @@
 # ¿Qué es GLOBE Observer?
 
+*Nota: Esta traducción fue generada automáticamente y puede contener errores o imprecisiones. Consulta la [versión original en inglés](https://geo-di-lab.github.io/emerge-lessons/docs/ch1/lesson3.html).*
+
 En esta lección presentaremos [GLOBE Observer](https://observer.globe.gov/), una aplicación de ciencia participativa respaldada por NASA que te permite contribuir a la investigación ambiental.
 
 Consulta aquí un [panel interactivo de datos de GLOBE](https://experience.arcgis.com/experience/15c3e38176ec44d1a2f250c218343b4b).
@@ -31,7 +33,6 @@ Los datos que recopilas, junto con millones de observaciones adicionales, forman
 > **Idea clave: los datos de la ciencia participativa como “verdad en el terreno”.** Los datos de GLOBE Observer suelen servir como referencia para verificar observaciones satelitales. La verificación en el terreno consiste en comparar lo que los satélites observan desde el espacio con las condiciones reales de un lugar. Al contrastar las observaciones del público con imágenes o mediciones satelitales, el personal científico puede comprobar y mejorar la precisión de los datos satelitales. Tus contribuciones ayudan a que la teledetección, es decir, lo que observamos mediante satélites, sea más confiable al incorporar la perspectiva de quienes se encuentran en el terreno.
 
 ## Por qué los datos de GLOBE Observer son tan valiosos
-
 La recopilación de datos ambientales a nivel del terreno es fundamental porque los satélites no pueden observarlo todo. Los satélites ofrecen observaciones frecuentes de todo el planeta, pero tienen limitaciones de resolución y alcance. Por ejemplo, muchos mapas mundiales de cobertura terrestre tienen una resolución de cientos de metros por píxel. Un pequeño parque urbano o estanque podría ser demasiado pequeño para aparecer.
 
 De forma similar, un satélite puede inferir dónde podrían existir condiciones favorables para los mosquitos, como temperaturas cálidas, agua estancada y vegetación verde, pero no puede observar directamente los mosquitos ni sus larvas desde la órbita. Ahí es donde intervienes tú.
@@ -60,8 +61,32 @@ Finalmente, los datos de GLOBE Observer son abiertos y accesibles. Cualquier per
 
 Al contribuir, no solo ayudas al avance mundial de la ciencia. También creas un recurso que las comunidades y las personas en formación pueden utilizar para comprender y mejorar su ambiente local.
 
-## La herramienta Land Cover: mapear nuestro ambiente
+## Cómo trabajan juntos GLOBE y los satélites de NASA
 
+Los satélites de NASA y las personas observadoras de GLOBE miden el mismo planeta de dos maneras diferentes. Los satélites ven grandes áreas con frecuencia, pero solo desde muy lejos. Las personas observadoras ven un lugar pequeño con gran detalle, pero solo donde y cuando alguien sale al exterior. Cada uno ayuda al otro.
+
+**Cómo las observaciones en el terreno ayudan a los satélites**
+
+- **Validación (comprobar la respuesta).** El personal científico usa las mediciones satelitales para crear productos como mapas de temperatura de la superficie terrestre, humedad del suelo o cobertura terrestre. Para saber si un producto es correcto, lo comparan con mediciones tomadas en el terreno en el mismo lugar y momento. Las observaciones de GLOBE son una fuente de estas mediciones en el terreno.
+- **Datos de entrenamiento (enseñar con ejemplos).** Los programas informáticos que convierten imágenes satelitales en mapas de cobertura terrestre aprenden a partir de ejemplos. Una fotografía de cobertura terrestre de GLOBE etiquetada como "bosque" o "agua" es el tipo de ejemplo que estos programas necesitan.
+- **Coincidencias satelitales.** Cuando reportas nubes en la aplicación GLOBE Observer, NASA puede enviarte una "coincidencia satelital" (satellite match): lo que un satélite vio sobre tu ubicación aproximadamente a la misma hora. Esto te permite comparar tu vista desde el terreno con la vista desde el espacio.
+- **Una larga historia.** GLOBE ha apoyado misiones de NASA durante muchos años. Por ejemplo, GLOBE creó un protocolo de humedad del suelo para que los estudiantes pudieran recopilar mediciones y compararlas con el satélite SMAP (Soil Moisture Active Passive) de NASA.
+
+**Cómo los satélites ayudan a la ciencia de los mosquitos**
+
+Los satélites no pueden ver las larvas de mosquito, pero sí pueden medir las condiciones que las larvas necesitan. A lo largo de este libro, combinaremos las observaciones de GLOBE Mosquito Habitat Mapper con datos de observación de la Tierra de NASA, como:
+
+| Lo que necesitan las larvas | Lo que mide el satélite | Fuente de datos de NASA |
+|---|---|---|
+| Agua cálida | Temperatura de la superficie terrestre | MODIS (satélites Terra y Aqua) |
+| Agua estancada por lluvias recientes | Lluvia | GPM IMERG (Global Precipitation Measurement) |
+| Suelo húmedo donde los charcos duran | Humedad del suelo | SMAP |
+| Aire húmedo, para que los mosquitos adultos vivan más tiempo | Vapor de agua en el aire | Daymet |
+| Plantas que dan sombra y alimento | Verdor de la vegetación (NDVI) | Landsat, HLS y MODIS |
+
+Cuando colocamos una observación de GLOBE (larvas encontradas o no encontradas, en un lugar y fecha determinados) junto a las mediciones satelitales de los días anteriores, podemos preguntarnos: *¿qué condiciones tienen en común los lugares con larvas?* Esta es la idea principal detrás de los modelos de hábitat de mosquitos de este libro.
+
+## La herramienta Land Cover: mapear nuestro ambiente
 Una de las herramientas principales de la aplicación GLOBE Observer es Land Cover. La cobertura terrestre describe qué cubre el suelo de una zona determinada. Por ejemplo, puede tratarse de bosque, pasto, agua, pavimento, edificios o suelo descubierto.
 
 El monitoreo de la cobertura terrestre es importante porque influye en muchos aspectos de la vida. Sus cambios pueden afectar el clima y la precipitación locales, modificar la manera en que fluye el agua y, por lo tanto, el riesgo de inundación, afectar la biodiversidad e incluso contribuir al cambio climático o ayudar a mitigarlo.
@@ -89,7 +114,6 @@ Al enviar tu observación, señalas esta diferencia al personal científico. Con
 Por ejemplo, las autoridades locales podrían utilizar mapas de cobertura terrestre creados por el público para identificar los vecindarios que carecen de espacios verdes y que podrían ser más calurosos o propensos a inundaciones. También podrían seguir los cambios de esas condiciones de un año a otro.
 
 ## Mosquito Habitat Mapper: localizar los criaderos
-
 Otra herramienta fundamental, especialmente pertinente para la salud pública, es Mosquito Habitat Mapper (MHM). Los mosquitos no son solo plagas molestas. Son vectores de enfermedades graves como el virus del Nilo Occidental, el dengue, el Zika y la malaria.
 
 De hecho, los mosquitos se consideran los animales más mortíferos del mundo debido a las enfermedades que transmiten, responsables de millones de muertes cada año. Comprender dónde se reproducen puede ayudar a las comunidades y al personal científico a predecir y prevenir brotes.
@@ -125,7 +149,6 @@ La idea de que la ciencia participativa apoye la salud pública local es uno de 
 *Uso de GLOBE Observer Mosquito Habitat Mapper en el terreno. La aplicación guía a las personas para identificar fuentes de agua estancada y reportar las larvas observadas. Al aportar estas observaciones, las personas voluntarias ayudan a localizar criaderos de mosquitos e incluso pueden tomar medidas para eliminarlos.*
 
 ## De los datos comunitarios a la acción comunitaria
-
 En conjunto, las herramientas Land Cover y Mosquito Habitat Mapper demuestran el poder de GLOBE Observer: personas comunes que recopilan datos de valor científico. Sin embargo, el impacto no termina con la recopilación de datos. La visión de proyectos como EMERGE es convertir estas observaciones en conocimientos que permitan actuar. Al participar en GLOBE Observer, no solo aprendes sobre tu ambiente. También formas parte de una red de información que se extiende desde tu vecindario hasta NASA.
 
 Desde la perspectiva científica, tus contribuciones alimentan investigaciones sobre el cambio ambiental y la salud. El personal científico de NASA y otras organizaciones analiza los datos de GLOBE Observer para mejorar modelos climáticos, seguir cambios ecológicos y desarrollar sistemas de alerta temprana para enfermedades. Por ejemplo, las fotografías de cobertura terrestre de GLOBE se han utilizado para entrenar algoritmos de inteligencia artificial capaces de clasificar automáticamente el uso del suelo, combinando las observaciones humanas con el aprendizaje automático. Los datos de hábitats de mosquitos se han estudiado en relación con los patrones de precipitación y temperatura para ayudar a validar riesgos calculados mediante satélites.
@@ -148,10 +171,17 @@ En resumen, GLOBE Observer es una puerta de entrada para hacer ciencia real medi
 
 Enlaces para comenzar:
 
-- [Aplicación GLOBE Observer](https://observer.globe.gov/do-globe-observer/getting-started/creating-an-account): descarga la aplicación u obtén más información en el sitio oficial [science.nasa.gov](science.nasa.gov).
+- [Aplicación GLOBE Observer](https://observer.globe.gov/do-globe-observer/getting-started/creating-an-account): descarga la aplicación desde el [sitio web de GLOBE Observer](https://observer.globe.gov/about/get-the-app).
 - [GLOBE Land Cover](https://observer.globe.gov/do-globe-observer/land-cover): conoce la herramienta de cobertura terrestre y consulta los tutoriales en el sitio web de GLOBE Observer.
 - [GLOBE Mosquito Habitat Mapper](https://observer.globe.gov/do-globe-observer/mosquito-habitats): aprende a utilizar esta herramienta y consulta los consejos de seguridad del conjunto de recursos de GLOBE Observer. También encontrarás una guía de Mosquito Habitat Mapper y una divertida actividad de bingo de mosquitos.
 - [Datos del programa GLOBE](https://www.globe.gov/globe-data/retrieve-data): visualiza y descarga datos de GLOBE, incluidas las observaciones de cobertura terrestre y mosquitos, mediante su sistema de visualización y sus herramientas de acceso. Intenta encontrar tu propia observación en el mapa.
 - [Ejemplos de investigaciones estudiantiles](https://www.globe.gov/web/united-states-of-america/home/student-research-symposia): explora proyectos estudiantiles que utilizaron datos de GLOBE para obtener inspiración. Quizá tu proyecto forme parte de esta lista en el futuro.
+
+Enlaces a datos de observación de la Tierra de NASA:
+
+- [NASA Earthdata](https://www.earthdata.nasa.gov/): busca conjuntos de datos de NASA, lee guías breves sobre cada tema (como la lluvia o la vegetación) y descarga datos con una cuenta gratuita de Earthdata.
+- [NASA Worldview](https://worldview.earthdata.nasa.gov/): explora imágenes satelitales diarias de toda la Tierra en tu navegador web, sin necesidad de programar. Intenta encontrar tu ciudad en un día nublado y en un día despejado.
+- [NASA ARSET](https://www.earthdata.nasa.gov/data/projects/arset): el programa de capacitación en teledetección aplicada de NASA (Applied Remote Sensing Training). ARSET ofrece capacitaciones gratuitas en línea, para principiantes y niveles más avanzados, sobre el uso de datos satelitales en temas como la salud, el agua y los desastres.
+- [Coincidencias satelitales de GLOBE Observer](https://observer.globe.gov/do-globe-observer/clouds/science#satellitematching): aprende cómo se emparejan las observaciones de nubes de GLOBE con imágenes satelitales de NASA.
 
 Al explorar estos recursos, podrás profundizar tu participación y aprovechar al máximo todo lo que GLOBE Observer ofrece. ¡Feliz exploración! Esperamos conocer tus contribuciones a este esfuerzo mundial.

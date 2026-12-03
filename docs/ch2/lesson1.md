@@ -1,5 +1,7 @@
 # ¿Por qué analizar datos?
 
+*Nota: Esta traducción fue generada automáticamente y puede contener errores o imprecisiones. Consulta la [versión original en inglés](https://geo-di-lab.github.io/emerge-lessons/docs/ch2/lesson1.html).*
+
 Si has recopilado datos mediante la ciencia participativa, o estás pensando en hacerlo, quizá te preguntes: ¿qué ocurre después? ¿Por qué analizamos los datos? ¿Y cómo transforma el análisis las observaciones sin procesar en conocimientos significativos?
 
 Este capítulo explica **por qué el análisis de datos es fundamental** para las ciencias ambientales, la acción comunitaria y la salud pública. Ya seas estudiante, educador, líder comunitario o una persona curiosa, esta lección mostrará cómo el análisis nos ayuda a responder preguntas, encontrar patrones y tomar decisiones informadas.

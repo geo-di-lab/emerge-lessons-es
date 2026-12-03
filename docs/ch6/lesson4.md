@@ -1,5 +1,7 @@
 # Comparte tus hallazgos
 
+*Nota: Esta traducción fue generada automáticamente y puede contener errores o imprecisiones. Consulta la [versión original en inglés](https://geo-di-lab.github.io/emerge-lessons/docs/ch6/lesson4.html).*
+
 Una vez que hayas recopilado y analizado los datos y preparado una historia, el último paso es compartir lo que descubriste con otras personas. Ya sea que presentes tus resultados ante tus compañeros de clase, envíes un correo electrónico a una autoridad municipal, organices un evento en una biblioteca o publiques tus resultados en un sitio web, **compartir tus hallazgos ayuda a convertir los datos en acciones**.
 
 En esta lección, exploraremos **cómo, dónde y por qué** compartir tus resultados con tu comunidad y con un público más amplio.

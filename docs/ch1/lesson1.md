@@ -1,5 +1,7 @@
 # ¿Qué es la ciencia participativa?
 
+*Nota: Esta traducción fue generada automáticamente y puede contener errores o imprecisiones. Consulta la [versión original en inglés](https://geo-di-lab.github.io/emerge-lessons/docs/ch1/lesson1.html).*
+
 Partes de esta lección se adaptaron de una [entrada de blog más extensa que Caroline Nickerson escribió para CitSci](https://blog.citsci.org/2025/07/16/citizen-science-for-educators/).
 
 ## ¿Qué es la investigación?

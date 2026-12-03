@@ -1,5 +1,7 @@
 # Control de mosquitos mediante la depredación
 
+*Nota: Esta traducción fue generada automáticamente y puede contener errores o imprecisiones. Consulta la [versión original en inglés](https://geo-di-lab.github.io/emerge-lessons/docs/ch8/lesson1.html).*
+
 En esta lección analizaremos por qué estudiamos la depredación de los mosquitos.
 
 En una sección anterior del libro de texto, explicamos por qué investigamos a los mosquitos. Se consideran los vectores de enfermedades más mortales del mundo, y la transmisión de patógenos transmitidos por vectores depende de la dinámica de sus poblaciones. Observar la depredación es fundamental para comprender y controlar las poblaciones de mosquitos, ya que los depredadores pueden reducir la presencia de patógenos al eliminar parte de la población que los transmite.

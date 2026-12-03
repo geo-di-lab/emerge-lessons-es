@@ -22,7 +22,7 @@ bibtex_bibfiles:
 
 # Información sobre la ubicación del libro en la web
 repository:
-  url: https://github.com/geo-di-lab/emerge-lessons
+  url: https://github.com/geo-di-lab/emerge-lessons-es
   branch: main
 
 launch_buttons:

@@ -1,5 +1,7 @@
 # Organiza tu propio Data Camp
 
+*Nota: Esta traducción fue generada automáticamente y puede contener errores o imprecisiones. Consulta la [versión original en inglés](https://geo-di-lab.github.io/emerge-lessons/docs/ch6/lesson2.html).*
+
 ¿Quieres que tu biblioteca, salón de clases u organización participe en investigaciones ambientales y de salud pública? Puedes organizar tu propio **EMERGE Data Camp** utilizando nuestras herramientas gratuitas y nuestro plan de estudios de acceso abierto.
 
 Los Data Camps son programas prácticos y flexibles en los que las personas participantes aprenden a recopilar, analizar y compartir datos reales mediante las herramientas de [GLOBE Observer](https://observer.globe.gov/) de la NASA, específicamente los proyectos **Mosquito Habitat Mapper** y **Land Cover**. No se necesita experiencia previa ni formación técnica.

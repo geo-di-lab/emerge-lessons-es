@@ -1,5 +1,7 @@
 # Descargar datos de iNaturalist
 
+*Nota: Esta traducción fue generada automáticamente y puede contener errores o imprecisiones. Consulta la [versión original en inglés](https://geo-di-lab.github.io/emerge-lessons/docs/ch8/lesson3.html).*
+
 No existe un número exacto de especies depredadoras de mosquitos. Aunque en este capítulo presentamos cinco, hay muchas otras especies pertenecientes a una gran variedad de grupos taxonómicos.
 
 Esta guía explica cómo descargar datos de cualquier especie que quieras mapear junto con las observaciones de mosquitos de GLOBE e iNaturalist.

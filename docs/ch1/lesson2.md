@@ -1,5 +1,7 @@
 # ¿Por qué estudiar los mosquitos?
 
+*Nota: Esta traducción fue generada automáticamente y puede contener errores o imprecisiones. Consulta la [versión original en inglés](https://geo-di-lab.github.io/emerge-lessons/docs/ch1/lesson2.html).*
+
 En esta lección analizaremos por qué estudiamos los mosquitos y las enfermedades transmitidas por ellos.
 
 ## Los mosquitos se consideran los vectores de enfermedades más mortíferos del mundo

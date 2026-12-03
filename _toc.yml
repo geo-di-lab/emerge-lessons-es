@@ -34,21 +34,30 @@ parts:
   - file: docs/ch4/lesson4
   - file: docs/ch4/lesson5
 
-- caption: 5. Comunicación científica
+- caption: 5. Modelar hábitats de mosquitos con datos de la NASA
   chapters:
   - file: docs/ch5/lesson1
   - file: docs/ch5/lesson2
-  # - file: docs/ch5/lesson3
+  - file: docs/ch5/lesson3
   - file: docs/ch5/lesson4
+  - file: docs/ch5/lesson5
+  - file: docs/ch5/lesson6
 
-- caption: 6. Plantillas para tu análisis de datos
+- caption: 6. Comunicación científica
   chapters:
   - file: docs/ch6/lesson1
   - file: docs/ch6/lesson2
   - file: docs/ch6/lesson3
+  - file: docs/ch6/lesson4
 
-- caption: 7. Combinar datos de GLOBE e iNaturalist
+- caption: 7. Plantillas para tu análisis de datos
   chapters:
   - file: docs/ch7/lesson1
   - file: docs/ch7/lesson2
   - file: docs/ch7/lesson3
+
+- caption: 8. Combinar datos de GLOBE e iNaturalist
+  chapters:
+  - file: docs/ch8/lesson1
+  - file: docs/ch8/lesson2
+  - file: docs/ch8/lesson3

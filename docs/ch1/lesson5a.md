@@ -1,5 +1,7 @@
 # Configurar Google Earth Engine
 
+*Nota: Esta traducción fue generada automáticamente y puede contener errores o imprecisiones. Consulta la [versión original en inglés](https://geo-di-lab.github.io/emerge-lessons/docs/ch1/lesson5a.html).*
+
 ```{note}
 Recomendamos utilizar una dirección que termine en `@gmail.com` en lugar de una cuenta institucional con dominio `.org` o `.edu`. Google Cloud puede mostrar opciones diferentes según la configuración de tu correo institucional. Por esta razón, hemos comprobado que una cuenta de Gmail puede ser la mejor opción para trabajar con Google Earth Engine con fines educativos.
 ```
